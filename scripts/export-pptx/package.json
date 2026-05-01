@@ -1,0 +1,16 @@
+{
+  "name": "ppt-export-pptx",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Offline script: render each slide with headless Chromium and pack them into .pptx (light + dark).",
+  "scripts": {
+    "export": "node export.mjs",
+    "export:light": "node export.mjs --theme=light",
+    "export:dark": "node export.mjs --theme=dark"
+  },
+  "devDependencies": {
+    "pptxgenjs": "^3.12.0",
+    "puppeteer-core": "^23.0.0"
+  }
+}

@@ -1,0 +1,35 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Frontend build output
+frontend/dist/
+
+# Wails auto-generated bindings
+frontend/wailsjs/
+
+# Wails build output
+build/bin/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Export output
+scripts/export-pptx/dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
