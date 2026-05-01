@@ -12,6 +12,8 @@
 
 **Created by [Joe Shen](https://github.com/Joeshen) · Ktovoz**
 
+**English** · [中文](./README_CN.md)
+
 </div>
 
 ---
